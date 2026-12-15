@@ -1,4 +1,4 @@
-F.O.B. COMMANDER (7/5/2025)
+F.O.B. COMMANDER
 Requires: CBA
 
 SETUP
@@ -7,6 +7,8 @@ SETUP
 3. Place 1 playable unit.
 4. Put `execVM "playerLocalInit.sqf";` in the unit's init box.
 5. Start mission.
+
+[![Fob-Commander.png](https://i.postimg.cc/g0MQSdgL/Fob-Commander.png)](https://postimg.cc/CZqcdyTw)
 
 HOW TO PLAY
 - Build an F.O.B. to establish a base (do not manually place NATO flags).
