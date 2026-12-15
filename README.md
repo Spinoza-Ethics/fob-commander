@@ -39,21 +39,13 @@ Objectives cannot be canceled. Lower the enemy flag via scroll wheel to remove t
 - HQ (Late): Interact with green comms station (intact or destroyed). Virtual Arsenal, heavy enemies; high XP/FC.
 - Top Secret (End Game): Salt-lake site. Destroy device; Virtual Arsenal; 2-4 optional HVTs; massive XP/FC. Lower the flag afterward for FPS.
 
-SYSTEMS
-- F.O.B. Building: Tracked by created NATO flags. Do not manually place NATO flags.
-- Sitrep: Shows rank, Field Credits (FC), and status.
-- Supports: F.O.B. NATO flag.
-- Vehicles & Missions: F.O.B. map.
-- Support Radio: Must be on the ground to use.
-- Camp: Interact with campfire to skip 4 hours (size scales with group).
-
 RANKS
 Recruit: 0 | Private: 100 | Corporal: 250 | Sergeant: 500 | Staff Sergeant: 750
 Lieutenant: 1,000 | Captain: 1,500 | Major: 2,000 | Colonel: 3,000
 Warlord: 5,000 | FOB Commander: 10,000
 
-EDITING & ISSUES
-- Copy classnames in Eden Editor: Right-click -> Log -> Log classes to clipboard. Paste into `fobBuildScript`, `playerFaction`, or `rankInit`.
+Bugs & ISSUES
+- Copy classnames in Eden Editor: Right-click -> Log -> Log classes to clipboard. Paste into `fobBuildScript`, `playerFaction`, or `rankInit` to edit ANYTHING.
 - Incompatible with mods that wipe scroll-wheel actions (including Just Build).
 - Retry mission generation if it fails to find a safe position.
 - Recommended mod: DRONGO DYEL.
