@@ -3,7 +3,7 @@ Requires: CBA
 
 SETUP
 1. Create and save a scenario in Eden Editor.
-2. Copy mod files into the saved scenario folder.
+2. Copy all files into the saved scenario folder.
 3. Place 1 playable unit.
 4. Put `execVM "playerLocalInit.sqf";` in the unit's init box.
 5. Start mission.
