@@ -8,8 +8,6 @@ SETUP
 4. Put `execVM "playerLocalInit.sqf";` in the unit's init box.
 5. Start mission.
 
-[![Fob-Commander.png](https://i.postimg.cc/g0MQSdgL/Fob-Commander.png)](https://postimg.cc/CZqcdyTw)
-
 HOW TO PLAY
 - Build an F.O.B. to establish a base (do not manually place NATO flags).
 - Use the F.O.B. map to pick missions and spawn vehicles, and the F.O.B. NATO flag for supports.
