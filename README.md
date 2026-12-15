@@ -44,8 +44,7 @@ Recruit: 0 | Private: 100 | Corporal: 250 | Sergeant: 500 | Staff Sergeant: 750
 Lieutenant: 1,000 | Captain: 1,500 | Major: 2,000 | Colonel: 3,000
 Warlord: 5,000 | FOB Commander: 10,000
 
-Bugs & ISSUES
-- Copy classnames in Eden Editor: Right-click -> Log -> Log classes to clipboard. Paste into `fobBuildScript`, `playerFaction`, or `rankInit` to edit ANYTHING.
+CUSTOM FACTIONS & BUGS
+- Copy classnames in Eden Editor: Right-click -> Log -> Log classes to clipboard. Paste into `fobBuildScript`, `playerFaction`, or `rankInit` to edit any Faction or anything else in mod.
 - Incompatible with mods that wipe scroll-wheel actions (including Just Build).
-- Retry mission generation if it fails to find a safe position.
-- Recommended mod: DRONGO DYEL.
+- Retry mission generation, if it fails to find a safe position (searches for flat open land to create mission).
