@@ -1,9 +1,12 @@
 F.O.B. COMMANDER
-Requires: CBA
 
-SETUP
+Subscribe to mod on Steam:https://steamcommunity.com/sharedfiles/filedetails/?id=3634662385
+
+Subscribe to required dependency:https://steamcommunity.com/workshop/filedetails/?id=450814997
+
+Or SETUP Manaully
 1. Create and save a scenario in Eden Editor.
-2. Copy mod files into the saved scenario folder.
+2. Copy all files from Public Or Dev Branch into the saved scenario folder.
 3. Place 1 playable unit.
 4. Put `execVM "playerLocalInit.sqf";` in the unit's init box.
 5. Start mission.
